@@ -1,0 +1,5 @@
+{
+  "name": "EggMan Remixer",
+  "description": "An AI-powered image editor that transforms characters using the Gemini 2.5 Flash Image model.",
+  "requestFramePermissions": []
+}
